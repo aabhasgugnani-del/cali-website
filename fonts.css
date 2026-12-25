@@ -1,4 +1,4 @@
 /* Olsen Regular is the approved CALI font. It has one weight, so no bold is faked.
    It has no rupee sign, so that one character comes from Mukta (SIL Open Font License). */
-@font-face{font-family:"Olsen";font-weight:100 900;font-display:swap;src:url(fonts/Olsen-Regular.otf) format("opentype")}
-@font-face{font-family:"Rupee";font-weight:100 900;font-display:swap;src:url(fonts/mukta-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+20B9}
+@font-face{font-family:"Olsen";font-weight:100 900;font-display:swap;src:url(Olsen-Regular.otf) format("opentype")}
+@font-face{font-family:"Rupee";font-weight:100 900;font-display:swap;src:url(mukta-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+20B9}
